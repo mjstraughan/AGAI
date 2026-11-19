@@ -4,6 +4,8 @@ from typing import List
 import spacy
 import torch
 from fastapi import FastAPI, File, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
+from app.routers import generate
 from PIL import Image
 from pydantic import BaseModel
 from torchvision import transforms
@@ -14,7 +16,26 @@ import torchvision.transforms as T
 from src.helper_lib.model import get_model 
 from app.bigram_model import bigram_model
 
-app = FastAPI()
+app = FastAPI(
+    title="SPS GenAI API",
+    description="Module 6 FastAPI service with Module 8 Energy-Based and Diffusion image generators",
+    version="1.0.0",
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+app.include_router(generate.router)
+
+
+@app.get("/")
+def root():
+    return {"message": "SPS GenAI API is running", "docs": "/docs"}
 
 # --- Initialize Models ---
 
