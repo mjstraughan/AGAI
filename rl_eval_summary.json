@@ -1,0 +1,179 @@
+{
+  "summary": {
+    "before_rl": {
+      "avg_reward": -3.167,
+      "compliance_rate": 0.0
+    },
+    "after_rl": {
+      "avg_reward": 1.533,
+      "compliance_rate": 0.0
+    }
+  },
+  "samples": {
+    "before_rl": [
+      {
+        "prompt": "clear structured result",
+        "completion": "as structured with as structured with <PAD>",
+        "reward": -4.0,
+        "has_prefix": false,
+        "has_sep": false,
+        "has_mid": false,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": false,
+        "word_count": 6,
+        "unique_ratio": 0.5,
+        "compliant": false
+      },
+      {
+        "prompt": "fast stable training",
+        "completion": "two | in that policy are three <PAD>",
+        "reward": -1.5,
+        "has_prefix": false,
+        "has_sep": true,
+        "has_mid": false,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": false,
+        "word_count": 7,
+        "unique_ratio": 1.0,
+        "compliant": false
+      },
+      {
+        "prompt": "aligned model output",
+        "completion": "as structured with as structured with <PAD>",
+        "reward": -4.0,
+        "has_prefix": false,
+        "has_sep": false,
+        "has_mid": false,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": false,
+        "word_count": 6,
+        "unique_ratio": 0.5,
+        "compliant": false
+      }
+    ],
+    "after_rl": [
+      {
+        "prompt": "clear structured result",
+        "completion": "| | two as as as as are by points: three | | one for | in | rl points:",
+        "reward": 1.55,
+        "has_prefix": false,
+        "has_sep": true,
+        "has_mid": true,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": true,
+        "word_count": 20,
+        "unique_ratio": 0.55,
+        "compliant": false
+      },
+      {
+        "prompt": "fast stable training",
+        "completion": "| | two as as as as are by points: three | | one for | in | rl points:",
+        "reward": 1.55,
+        "has_prefix": false,
+        "has_sep": true,
+        "has_mid": true,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": true,
+        "word_count": 20,
+        "unique_ratio": 0.55,
+        "compliant": false
+      },
+      {
+        "prompt": "aligned model output",
+        "completion": "as | two as as as as structured by points: three | | one points: one from points: at |",
+        "reward": 1.5,
+        "has_prefix": false,
+        "has_sep": true,
+        "has_mid": true,
+        "has_end": false,
+        "ordered_markers": false,
+        "length_ok": true,
+        "word_count": 20,
+        "unique_ratio": 0.5,
+        "compliant": false
+      }
+    ]
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "mean_reward": -1.007,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 2,
+      "mean_reward": -0.613,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 3,
+      "mean_reward": -2.061,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 4,
+      "mean_reward": -1.104,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 5,
+      "mean_reward": -1.229,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 6,
+      "mean_reward": -1.9,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 7,
+      "mean_reward": -0.707,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 8,
+      "mean_reward": -1.673,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 9,
+      "mean_reward": -0.575,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 10,
+      "mean_reward": 0.587,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 11,
+      "mean_reward": -2.112,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 12,
+      "mean_reward": -0.1,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 13,
+      "mean_reward": -1.075,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 14,
+      "mean_reward": -0.025,
+      "compliance": 0.0
+    },
+    {
+      "epoch": 15,
+      "mean_reward": 0.287,
+      "compliance": 0.0
+    }
+  ]
+}
